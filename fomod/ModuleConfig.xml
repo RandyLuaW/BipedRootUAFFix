@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://qconsulting.ca/fo3/ModConfig5.0.xsd">
+  <moduleName>Biped Root UAF Fix 1.0.0</moduleName>
+  <requiredInstallFiles>
+    <file source="dll_se1597/SKSE/Plugins/BipedRootUAFFix.dll" destination="SKSE\Plugins\BipedRootUAFFix.dll" priority="0" />
+    <file source="readme/BipedRootUAFFix-README.txt" destination="BipedRootUAFFix-README.txt" priority="0" />
+    <folder source="licenses" destination="licenses" priority="0" />
+  </requiredInstallFiles>
+  <installSteps order="Explicit">
+    <installStep name="Configuration">
+      <optionalFileGroups order="Explicit">
+        <group name="Configuration Preset (Skyrim SE 1.5.97)" type="SelectExactlyOne">
+          <plugins order="Explicit">
+            <plugin name="Standard (Recommended)">
+              <description>Installs BipedRootUAFFix.ini with both Layer 1 (GC slot ordering guard) and Layer 2 (BipedAnim::root refcount pinning) enabled, and verbose logging disabled for zero hot-path I/O overhead. Strictly for Skyrim SE 1.5.97 (SKSE64 2.0.20+ and Address Library SE format 1).</description>
+              <conditionFlags>
+                <flag name="cfgStandard">On</flag>
+              </conditionFlags>
+              <typeDescriptor>
+                <type name="Recommended" />
+              </typeDescriptor>
+            </plugin>
+            <plugin name="Diagnostic Logging">
+              <description>Same dual-layer fix with bVerboseLog = true enabled in BipedRootUAFFix.ini so initial GC deferrals and root pin events are logged to Documents\My Games\Skyrim Special Edition\SKSE\BipedRootUAFFix.log. Useful for short verification sessions; switch bVerboseLog back to false for normal play.</description>
+              <conditionFlags>
+                <flag name="cfgDiag">On</flag>
+              </conditionFlags>
+              <typeDescriptor>
+                <type name="Optional" />
+              </typeDescriptor>
+            </plugin>
+          </plugins>
+        </group>
+      </optionalFileGroups>
+    </installStep>
+  </installSteps>
+  <conditionalFileInstalls>
+    <patterns>
+      <pattern>
+        <dependencies>
+          <flagDependency flag="cfgStandard" value="On" />
+        </dependencies>
+        <files>
+          <file source="preset_standard/SKSE/Plugins/BipedRootUAFFix.ini" destination="SKSE\Plugins\BipedRootUAFFix.ini" priority="0" />
+        </files>
+      </pattern>
+      <pattern>
+        <dependencies>
+          <flagDependency flag="cfgDiag" value="On" />
+        </dependencies>
+        <files>
+          <file source="preset_diag/SKSE/Plugins/BipedRootUAFFix.ini" destination="SKSE\Plugins\BipedRootUAFFix.ini" priority="0" />
+        </files>
+      </pattern>
+    </patterns>
+  </conditionalFileInstalls>
+</config>

@@ -1,0 +1,22 @@
+Biped Root UAF Fix (BipedRootUAFFix)
+Copyright (c) 2026 RandyLua (GitHub: @RandyLuaW)
+SPDX-License-Identifier: LicenseRef-MITNC-1.0
+
+This software is distributed under the MIT + NO CLAUDE License (MITNC-1.0);
+see the LICENSE file for the full authoritative text. Because Section 2
+excludes Anthropic, PBC and its Affiliates/products (Excluded Parties), this
+is a source-available custom license rather than an OSI-approved open-source
+license. For all non-Excluded parties, MIT permissions apply subject to
+Section 1 (Notice and Flow-Down) and Section 2 (No Claude Exclusion).
+
+Official repository:
+    https://github.com/RandyLuaW/BipedRootUAFFix
+
+Third-party libraries statically linked into the released DLL keep their own
+licenses; see THIRD-PARTY-NOTICES.txt for full details.
+
+This software is a standalone SKSE64 plugin for The Elder Scrolls V: Skyrim
+Special Edition (v1.5.97) and requires SKSE64 and Address Library for SKSE
+Plugins. It ships no ESP/ESL records, no Papyrus scripts, and no game assets.
+It is not affiliated with, endorsed by, or sponsored by Bethesda Softworks,
+ZeniMax Media, the SKSE team, or any mod hosting site.

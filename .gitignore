@@ -1,0 +1,38 @@
+# Build & staging outputs
+build/
+build-*/
+out/
+dist/
+release/
+_audit_work/
+*.dll
+*.exe
+*.pdb
+*.lib
+*.exp
+*.ilk
+*.obj
+*.zip
+*.7z
+*.sha256
+
+# Local engineering memory & diagnostics (do not publish)
+PROJECT_MEMORY.md
+AGENTS.md
+*.log
+*.bak
+.env
+.env.*
+
+# IDE / OS / Python cache
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+.cache/
+compile_commands.json
+CMakeUserPresets.json
+.DS_Store
+Thumbs.db
+__pycache__/

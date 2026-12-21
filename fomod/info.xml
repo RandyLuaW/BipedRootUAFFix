@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<fomod>
+  <Name>Biped Root UAF Fix</Name>
+  <Author>RandyLua</Author>
+  <Version>1.0.0</Version>
+  <Description>Dual-layer SKSE64 fix for Skyrim SE 1.5.97 preventing vanilla BipedAnim::root dangling raw-pointer Use-After-Free CTDs (SkyrimSE.exe+0D419DD / REL::ID 74481+0x6D) during GarbageCollector teardown and non-GC 3D release paths. Pure DLL plugin, no ESP, zero save footprint.</Description>
+  <Website>https://github.com/RandyLuaW/BipedRootUAFFix</Website>
+</fomod>
