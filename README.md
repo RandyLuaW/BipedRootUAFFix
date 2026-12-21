@@ -1,6 +1,6 @@
 <div align="center">
 
-# Biped Root UAF Fix
+# Biped Root UAF CTD Fix
 
 **A minimal dual-layer SKSE64 plugin for Skyrim SE 1.5.97 that prevents the vanilla `BipedAnim::root` dangling raw-pointer Use-After-Free CTD during `GarbageCollector` teardown and 3D unload.**
 
@@ -55,7 +55,7 @@ Two independent, complementary layers protect both GC and non-GC teardown paths:
 
 ## Quick start
 
-1. Download `BipedRootUAFFix-1.0.0-SE-FOMOD.zip` from [GitHub Releases](https://github.com/RandyLuaW/BipedRootUAFFix/releases) (or Nexus Mods).
+1. Download `BipedRootUAFCTDFix-1.0.0-SE-FOMOD.zip` from [GitHub Releases](https://github.com/RandyLuaW/BipedRootUAFFix/releases) (or Nexus Mods).
 2. Install via **Mod Organizer 2** or **Vortex** and select **Standard (Recommended)** (or **Diagnostic Logging** for verbose first-run verification).
 3. Launch Skyrim SE 1.5.97 via SKSE64 and verify `Documents\My Games\Skyrim Special Edition\SKSE\BipedRootUAFFix.log`:
 

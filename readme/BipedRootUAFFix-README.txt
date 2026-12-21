@@ -1,5 +1,5 @@
-Biped Root UAF Fix (BipedRootUAFFix) v1.0.0
-===========================================
+Biped Root UAF CTD Fix (BipedRootUAFFix) v1.0.0
+===============================================
 Author: RandyLua (GitHub: @RandyLuaW)
 Repository: https://github.com/RandyLuaW/BipedRootUAFFix
 License: MIT + NO CLAUDE License (MITNC-1.0) — source-available (see licenses/)

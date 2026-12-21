@@ -1,4 +1,4 @@
-Biped Root UAF Fix (BipedRootUAFFix)
+Biped Root UAF CTD Fix (BipedRootUAFFix)
 Copyright (c) 2026 RandyLua (GitHub: @RandyLuaW)
 SPDX-License-Identifier: LicenseRef-MITNC-1.0
 

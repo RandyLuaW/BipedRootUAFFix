@@ -1,6 +1,6 @@
 # Changelog
 
-All notable changes to **Biped Root UAF Fix** (`BipedRootUAFFix`) are documented here.
+All notable changes to **Biped Root UAF CTD Fix** (`BipedRootUAFFix`) are documented here.
 Format follows [Keep a Changelog](https://keepachangelog.com/); versioning uses `MAJOR.MINOR.PATCH`.
 
 ## [1.0.0] - 2026-12-21
@@ -17,4 +17,4 @@ First public release targeting **Skyrim Special Edition 1.5.97** (`SKSE64 2.0.20
   - Covers non-GC early-free paths (including `PlayerCharacter` skipping GC Slot `[2]` in `TESObjectREFR::Set3D` and external `BSTSmartPointer<BipedAnim>` holders outliving Slot `[1]`).
 - Optional `Data/SKSE/Plugins/BipedRootUAFFix.ini` toggles (`bEnableGCOrderFix`, `bEnableRootPinFix`, `bVerboseLog`) and save/reload counter telemetry (`slot2Deferred`, `pinned`, `unpinned`, `activePins`, `uafPrevented`).
 - Strict runtime version gate (safely disables on unsupported runtimes) and pre-install byte-pattern self-checks.
-- FOMOD installer package (`BipedRootUAFFix-1.0.0-SE-FOMOD.zip`, MO2 and Vortex compatible, validated against `ModConfig5.0.xsd`) with Standard and Diagnostic Logging presets.
+- FOMOD installer package (`BipedRootUAFCTDFix-1.0.0-SE-FOMOD.zip`, MO2 and Vortex compatible, validated against `ModConfig5.0.xsd`) with Standard and Diagnostic Logging presets.

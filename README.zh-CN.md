@@ -1,6 +1,6 @@
 <div align="center">
 
-# Biped Root UAF Fix
+# Biped Root UAF CTD Fix
 
 **面向《上古卷轴 5：天际》SE 1.5.97 的轻量级双层 SKSE64 修复插件：根治原版引擎 `BipedAnim::root` 裸指针悬空（Use-After-Free）闪退。**
 
@@ -55,7 +55,7 @@
 
 ## 快速开始
 
-1. 从 [GitHub Releases](https://github.com/RandyLuaW/BipedRootUAFFix/releases)（或 Nexus Mods）下载 `BipedRootUAFFix-1.0.0-SE-FOMOD.zip`。
+1. 从 [GitHub Releases](https://github.com/RandyLuaW/BipedRootUAFFix/releases)（或 Nexus Mods）下载 `BipedRootUAFCTDFix-1.0.0-SE-FOMOD.zip`。
 2. 使用 **Mod Organizer 2** 或 **Vortex** 安装，向导中选择 **Standard (Recommended)**（如需首次验证详细事件，可选 **Diagnostic Logging**）。
 3. 通过 SKSE64 启动游戏，检查 `Documents\My Games\Skyrim Special Edition\SKSE\BipedRootUAFFix.log`：
 

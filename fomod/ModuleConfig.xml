@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://qconsulting.ca/fo3/ModConfig5.0.xsd">
-  <moduleName>Biped Root UAF Fix 1.0.0</moduleName>
+  <moduleName>Biped Root UAF CTD Fix 1.0.0</moduleName>
   <requiredInstallFiles>
     <file source="dll_se1597/SKSE/Plugins/BipedRootUAFFix.dll" destination="SKSE\Plugins\BipedRootUAFFix.dll" priority="0" />
     <file source="readme/BipedRootUAFFix-README.txt" destination="BipedRootUAFFix-README.txt" priority="0" />
